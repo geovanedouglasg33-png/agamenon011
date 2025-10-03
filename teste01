@@ -1,0 +1,4 @@
+cd /caminho/onde/descompactou/agamenon
+git init
+git add .
+git commit -m "Loja Agamenon inicial"
